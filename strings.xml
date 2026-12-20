@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bee Swarm Mobile</string>
+    <string name="accessibility_service_label">Bee Swarm Mobile gesture service</string>
+    <string name="accessibility_service_description">Performs user-configured touch gestures for the macro.</string>
+</resources>
